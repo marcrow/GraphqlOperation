@@ -1,6 +1,6 @@
 # Gradle
 .gradle/
-build/
+build/tmp
 !gradle/wrapper/gradle-wrapper.jar
 
 # IDE
@@ -22,8 +22,6 @@ Thumbs.db
 
 # Java
 *.class
-*.jar
-!gradle/wrapper/gradle-wrapper.jar
 *.war
 *.ear
 *.log
